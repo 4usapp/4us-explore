@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>Page not found — 4Us</title>
+  <meta name="description" content="This page isn’t here anymore. Find what’s happening in Los Angeles on 4Us Explore.">
+  <link rel="canonical" href="https://explore.4us.co/">
+  <meta name="theme-color" content="#080f1e">
+  <link rel="icon" href="https://explore.4us.co/favicon.ico" sizes="any">
+  <link rel="icon" href="https://explore.4us.co/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="https://explore.4us.co/apple-touch-icon.png">
+  <meta property="og:site_name" content="4Us">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Page not found — 4Us">
+  <meta property="og:description" content="This page isn’t here anymore. Find what’s happening in Los Angeles on 4Us Explore.">
+  <meta property="og:url" content="https://explore.4us.co/">
+  <meta property="og:image" content="https://explore.4us.co/og-card.jpg">
+  <meta property="og:image:alt" content="4Us">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Page not found — 4Us">
+  <meta name="twitter:description" content="This page isn’t here anymore. Find what’s happening in Los Angeles on 4Us Explore.">
+  <meta name="twitter:image" content="https://explore.4us.co/og-card.jpg">
+  <link rel="stylesheet" href="/explore-glass/customer-journey-compact.css">
+  <link rel="stylesheet" href="/explore-glass/plain-headings.css">
+  <link rel="stylesheet" href="/host/host.css">
+</head>
+<body class="customer-journey host-page" data-theme="dark">
+  <div class="host-ambient" aria-hidden="true"></div>
+  <main id="host-main" class="host-main" tabindex="-1">
+    <header class="host-header">
+      <a href="/" class="host-mark" aria-label="4Us Explore"><img src="/explore-glass/4us-sculpted-logo.svg" width="60" height="52" alt="4Us"></a>
+      <h1 class="host-title">This page isn’t here.</h1>
+    </header>
+    <div class="host-paths">
+      <section class="host-panel" aria-label="Where to go next">
+        <p id="nf-copy">The link may be old, or the event may have ended.</p>
+        <a class="host-cta" href="/">See what’s happening</a>
+        <p class="host-alt"><a href="/pocket/">Your saved events</a> · <a href="/host/">Share an event</a></p>
+      </section>
+    </div>
+  </main>
+  <script>
+    // An event added since the last rebuild: send its link to the live event view.
+    (function () {
+      var m = location.pathname.match(/^\/events\/(evt_[A-Za-z0-9_-]{12,64})\/?$/);
+      if (m) document.getElementById('nf-copy').textContent = 'This event has ended or was removed by the host.';
+    })();
+  </script>
+</body>
+</html>

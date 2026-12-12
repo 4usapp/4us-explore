@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Drop it in the Box: share your event — 4Us</title>
+  <meta name="description" content="Share an event link and flyer with 4Us. We review every submission before it shows on Explore.">
+  <link rel="canonical" href="https://explore.4us.co/host/">
+  <meta name="theme-color" content="#080f1e">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:site_name" content="4Us">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Drop it in the Box: share your event — 4Us">
+  <meta property="og:description" content="Share an event link and flyer with 4Us. We review every submission before it shows on Explore.">
+  <meta property="og:url" content="https://explore.4us.co/host/">
+  <meta property="og:image" content="https://explore.4us.co/og-card.jpg">
+  <meta property="og:image:alt" content="4Us">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Drop it in the Box: share your event — 4Us">
+  <meta name="twitter:description" content="Share an event link and flyer with 4Us. We review every submission before it shows on Explore.">
+  <meta name="twitter:image" content="https://explore.4us.co/og-card.jpg">
+  <link rel="stylesheet" href="/explore-glass/customer-journey-compact.css">
+  <link rel="stylesheet" href="/explore-glass/plain-headings.css">
+  <link rel="stylesheet" href="/host/host.css">
+  <link rel="stylesheet" href="/host/intake.css">
+</head>
+<body class="customer-journey host-page host-intake-page" data-theme="dark">
+  <a class="public-skip" href="#host-main">Skip to content</a>
+  <div class="host-ambient" aria-hidden="true"></div>
+  <main id="host-main" class="host-main" tabindex="-1">
+    <header class="host-header">
+      <a href="/" class="host-mark" aria-label="4Us Explore">
+        <img src="/explore-glass/4us-sculpted-logo.svg" width="60" height="52" alt="4Us">
+      </a>
+      <h1 class="host-title">Drop it in the Box</h1>
+    </header>
+
+    <div class="host-paths">
+      <section class="host-panel host-panel-drop" aria-label="Event submission">
+        <div class="host-panel-copy">
+          <div class="host-emblem host-drop-motion" aria-hidden="true">
+            <svg viewBox="0 0 72 72" fill="none">
+              <path d="M25 36V16a4 4 0 0 1 4-4h15l7 7v17M43 12v8h8M30 25h15m-15 6h12"/>
+              <path d="M18 34 9 46v11a5 5 0 0 0 5 5h44a5 5 0 0 0 5-5V46l-9-12H18Z"/>
+              <path d="M9 46h17l4 7h12l4-7h17"/>
+            </svg>
+          </div>
+          <p>Paste your event link to submit it for review. A flyer is optional.</p>
+        </div>
+        <details class="host-expansion" id="drop-box" open>
+          <summary hidden>Event submission</summary>
+          <div class="host-form-wrap">
+            <p class="host-readiness" id="drop-readiness" role="status">Loading submission availability…</p>
+            <noscript><p>Enable JavaScript to use the Drop Box.</p></noscript>
+            <form id="drop-form" action="/api/intake/drop-box" method="post" enctype="multipart/form-data" novalidate>
+              <fieldset id="drop-fields" disabled>
+                <label class="host-input" for="source">Event link
+                  <input id="source" name="sourceUrl" type="text" inputmode="url" maxlength="500" placeholder="Paste an Eventbrite or organizer link" autocapitalize="none" autocomplete="off" spellcheck="false" required>
+                </label>
+                <details class="host-extra" id="drop-extra">
+                  <summary>For faster approval, add details <small>(optional)</small></summary>
+                  <div class="host-extra-fields">
+                    <label class="host-input" for="flyers">Flyers or screenshots
+                      <input id="flyers" name="flyers" type="file" accept="image/jpeg,image/png,.jpg,.jpeg,.png" multiple aria-describedby="flyer-guidance">
+                      <small id="flyer-guidance">Up to three JPG or PNG images, up to 30 MB each. We optimize large images on your device. Your originals stay unchanged.</small>
+                    </label>
+                    <div class="host-consents" id="drop-flyer-permission" hidden>
+                      <label><input id="drop-flyer-grant" type="checkbox" name="flyerWebAppConsent" value="4us-flyer-web-app-v2" disabled><span>I have permission to let 4Us display the attached flyers on the website and app if the event is approved. 4Us may resize and crop them to fit.</span></label>
+                    </div>
+                    <label class="host-input" for="event-type">Admission
+                      <select id="event-type" name="eventType">
+                        <option value="">Leave unspecified</option>
+                        <option value="free-no-rsvp">Free entry without RSVP</option>
+                        <option value="free-rsvp">Free RSVP</option>
+                        <option value="ticketed">Tickets</option>
+                      </select>
+                    </label>
+                    <label class="host-input" for="notes">Event details
+                      <textarea id="notes" name="notes" rows="3" maxlength="1000" placeholder="Date, time, venue, address or anything else we should know"></textarea>
+                    </label>
+                    <div class="host-contact">
+                      <label class="host-input" for="contact-method">How may we reach you?
+                        <select id="contact-method" name="contactMethod">
+                          <option value="">No contact information</option>
+                          <option value="email">Email</option>
+                          <option value="instagram">Instagram</option>
+                          <option value="phone">Phone</option>
+                        </select>
+                      </label>
+                      <label class="host-input" for="contact"><span id="contact-label">Contact information</span>
+                        <input id="contact" name="contact" type="text" maxlength="160" disabled>
+                      </label>
+                    </div>
+                  </div>
+                </details>
+                <div class="host-consents">
+                  <label><input type="checkbox" name="reviewConsent" value="true" required><span>I have permission to share this link and any attached materials with 4Us for review.</span></label>
+                  <label><input type="checkbox" name="privacyAck" value="true" required><span>I’ve read the <a href="https://made.4us.co/privacy/">privacy policy</a>. If I provide contact details, 4Us may use them privately to follow up.</span></label>
+                </div>
+                <button type="submit" class="host-cta host-submit">Review draft</button>
+              </fieldset>
+            </form>
+            <section class="host-draft" id="drop-draft" aria-labelledby="drop-draft-title" hidden>
+              <h3 id="drop-draft-title" tabindex="-1">Review your event</h3>
+              <dl id="drop-summary"></dl>
+              <div id="drop-flyer-previews" class="host-flyer-previews"></div>
+              <p id="drop-check-status" role="status"></p>
+              <button type="button" id="drop-check-retry" class="host-cta" hidden>Retry bot check</button>
+              <button type="button" id="drop-send" class="host-cta host-submit" disabled>Submit for review</button>
+              <button type="button" id="drop-edit" class="host-cta">Back to editing</button>
+            </section>
+            <p class="host-result" id="drop-result" role="status" tabindex="-1" hidden></p>
+          </div>
+        </details>
+      </section>
+
+      
+    </div>
+
+    
+  </main>
+  <nav class="public-dock" aria-label="Main navigation">
+    <a href="/" data-public-nav="explore">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3.5 6 5.5-2.5 6 3 5.5-2.5v14l-5.5 2.5-6-3-5.5 2.5zM9 3.5v14m6-10.5v13.5"/></svg>
+      <span>Explore</span>
+    </a>
+    <a href="/pocket/" data-public-nav="pocket">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 7h17v3.25a1.75 1.75 0 0 0 0 3.5V17h-17v-3.25a1.75 1.75 0 0 0 0-3.5Z"/><path d="M14.5 7v2m0 2v2m0 2v2"/></svg>
+      <span>Pocket</span>
+    </a>
+    <a href="https://cur8.4us.co/" aria-current="page">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4.5" y="5.5" width="15" height="15" rx="2"/><path d="M8 3.5v4m8-4v4M4.5 10h15M12 12.5v5m-2.5-2.5h5"/></svg>
+      <span>Host</span>
+    </a>
+    <a href="/#get-app">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6.75" y="3" width="10.5" height="18" rx="2"/><path d="M11 17.75h2"/></svg>
+      <span>Get the app</span>
+    </a>
+  </nav>
+  <script src="/host/flyer-images.js" defer></script>
+  <script src="/host/host.js" defer></script>
+</body>
+</html>

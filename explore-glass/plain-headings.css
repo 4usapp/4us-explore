@@ -1,0 +1,39 @@
+@font-face {
+  font-family: '4Us Display';
+  src: url('/explore-glass/archivo-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+.public-explore-masthead,
+.customer-journey #public-pocket-title,
+.customer-journey #public-pocket-saved-title,
+.customer-journey #public-pocket-ticket-title,
+#public-event-list[data-browse-mode] .public-card-copy h3,
+#public-event-list .public-event-card h3,
+#public-pocket-list .public-event-card h3,
+#public-event-detail .public-event-detail h1,
+#public-flyer-title,
+.mobile-hero h1,
+.public-events-heading h2,
+.community-note h2 {
+  font-family: '4Us Display', Archivo, Arial, sans-serif;
+  font-stretch: normal;
+  font-weight: 630;
+  letter-spacing: -.042em;
+  color: var(--plain-heading-ink, #251b2e);
+}
+
+.customer-journey[data-theme='dark'] {
+  --plain-heading-ink: #fff;
+}
+
+.customer-journey[data-theme='pearl'] {
+  --plain-heading-ink: var(--ink);
+}
+
+.mobile-hero h1 span,
+#public-event-list :is(.public-event-card, .public-card-copy) h3 a,
+#public-pocket-list .public-event-card h3 a {
+  color: inherit;
+}
